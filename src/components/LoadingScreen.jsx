@@ -66,16 +66,9 @@ export default function LoadingScreen({ onComplete }) {
             transition={{ duration: 0.5, ease: 'easeOut' }}
             className="relative z-10 flex flex-col items-center"
           >
-            <div className="mb-7 flex items-center gap-3">
-              <div
-                className="flex h-11 w-11 items-center justify-center rounded-lg border border-[var(--accent-primary)]/40 bg-slate-950/70 shadow-[0_0_18px_rgba(34,211,238,0.18)] backdrop-blur-sm"
-              >
-                <span className="font-mono text-lg font-black tracking-tight text-[var(--accent-primary)]">&lt;/&gt;</span>
-              </div>
-              <div className="text-left">
-                <p className="text-[10px] uppercase tracking-[0.48em] text-[var(--text-secondary)]">Portfolio</p>
-                <h1 className="text-2xl font-black tracking-tight text-white">Param Mavani</h1>
-              </div>
+            <div className="mb-7 text-center">
+              <p className="text-[10px] uppercase tracking-[0.48em] text-[var(--text-secondary)]">Portfolio</p>
+              <h1 className="text-2xl font-black tracking-tight text-white">Param Mavani</h1>
             </div>
 
             <div className="mb-4 flex items-center gap-2 rounded-full border border-white/10 bg-slate-900/50 px-3 py-1.5 backdrop-blur-sm">
